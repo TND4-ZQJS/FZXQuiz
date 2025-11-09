@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>林连玉 — 常识模拟题（选择题 + 简答题）</title>
+  <style>
+    :root{--bg:#fbfbfd;--card:#fff;--accent:#2b6cb0}
+    body{font-family:Segoe UI,Helvetica,Arial,"Microsoft Yahei",sans-serif;background:var(--bg);color:#222;margin:0;padding:24px}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;gap:16px;align-items:center}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:4px 0 18px;color:#444}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(30,40,60,0.06);margin-bottom:14px}
+    ol{padding-left:18px}
+    .choices label{display:block;padding:8px;border-radius:6px;border:1px solid #eee;margin:6px 0;cursor:pointer}
+    .choices input{margin-right:8px}
+    .btn{display:inline-block;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;border:none;cursor:pointer}
+    .muted{color:#666;font-size:13px}
+    .answer-key{display:none;margin-top:12px}
+    .show{display:block}
+    .short-answer textarea{width:100%;min-height:70px;padding:10px;border-radius:6px;border:1px solid #ddd}
+    .result{padding:10px;border-radius:8px;margin-top:10px}
+    .correct{background:#e6ffed;border:1px solid #7ee1a8}
+    .wrong{background:#fff0f0;border:1px solid #f1a0a0}
+    footer{margin-top:18px;color:#666;font-size:13px}
+    @media print{body{padding:4mm} .btn{display:none} .card{box-shadow:none;border:1px solid #ddd}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>林连玉 — 常识模拟题（选择题 + 简答题）</h1>
+    </header>
+    <p class="lead">说明：本试卷包含选择题与简答题。答题完毕可点击“自动评分”查看选择题分数，或点击“显示答案”查看全部参考答案。适合给小学高年级学生练习与模拟比赛。</p>
+
+    <div class="card" id="mc-section">
+      <h2>一、选择题（每题2分，共16分）</h2>
+      <ol>
+        <li>
+          <div>1) 林连玉的原名是什么？</div>
+          <div class="choices">
+            <label><input type="radio" name="q1" value="A">A. 林采居</label>
+            <label><input type="radio" name="q1" value="B">B. 林以仁</label>
+            <label><input type="radio" name="q1" value="C">C. 林赓扬</label>
+            <label><input type="radio" name="q1" value="D">D. 林连祥</label>
+          </div>
+        </li>
+        <li>
+          <div>2) 林连玉出生于哪一年？</div>
+          <div class="choices">
+            <label><input type="radio" name="q2" value="A">A. 1899年</label>
+            <label><input type="radio" name="q2" value="B">B. 1901年</label>
+            <label><input type="radio" name="q2" value="C">C. 1910年</label>
+            <label><input type="radio" name="q2" value="D">D. 1924年</label>
+          </div>
+        </li>
+        <li>
+          <div>3) 他哪一年定居马来亚（吉隆坡）？</div>
+          <div class="choices">
+            <label><input type="radio" name="q3" value="A">A. 1924年</label>
+            <label><input type="radio" name="q3" value="B">B. 1935年</label>
+            <label><input type="radio" name="q3" value="C">C. 1946年</label>
+            <label><input type="radio" name="q3" value="D">D. 1951年</label>
+          </div>
+        </li>
+        <li>
+          <div>4) 他于哪一年成为马来亚联合邦公民？</div>
+          <div class="choices">
+            <label><input type="radio" name="q4" value="A">A. 1949年</label>
+            <label><input type="radio" name="q4" value="B">B. 1951年</label>
+            <label><input type="radio" name="q4" value="C">C. 1961年</label>
+            <label><input type="radio" name="q4" value="D">D. 1964年</label>
+          </div>
+        </li>
+        <li>
+          <div>5) 林连玉的公民权被取消的日期是：</div>
+          <div class="choices">
+            <label><input type="radio" name="q5" value="A">A. 1961年3月21日</label>
+            <label><input type="radio" name="q5" value="B">B. 1964年10月23日</label>
+            <label><input type="radio" name="q5" value="C">C. 1954年9月9日</label>
+            <label><input type="radio" name="q5" value="D">D. 1985年12月18日</label>
+          </div>
+        </li>
+        <li>
+          <div>6) 以下哪一句是林连玉的名言？</div>
+          <div class="choices">
+            <label><input type="radio" name="q6" value="A">A. “教育是国家的第一资源。”</label>
+            <label><input type="radio" name="q6" value="B">B. “平等的权利重于生命，不平等毋宁死。”</label>
+            <label><input type="radio" name="q6" value="C">C. “读万卷书不如行万里路。”</label>
+            <label><input type="radio" name="q6" value="D">D. “知识改变命运。”</label>
+          </div>
+        </li>
+        <li>
+          <div>7) 林连玉在教育界推动成立的全国性组织是：</div>
+          <div class="choices">
+            <label><input type="radio" name="q7" value="A">A. 吉隆坡华校教师福利基金</label>
+            <label><input type="radio" name="q7" value="B">B. 马来亚华校教师会总会（教总）</label>
+            <label><input type="radio" name="q7" value="C">C. 马来西亚教育部</label>
+            <label><input type="radio" name="q7" value="D">D. 林连玉基金会</label>
+          </div>
+        </li>
+        <li>
+          <div>8) 林连玉逝世的日期是：</div>
+          <div class="choices">
+            <label><input type="radio" name="q8" value="A">A. 1975年11月12日</label>
+            <label><input type="radio" name="q8" value="B">B. 1985年12月18日</label>
+            <label><input type="radio" name="q8" value="C">C. 1964年10月23日</label>
+            <label><input type="radio" name="q8" value="D">D. 1951年1月1日</label>
+          </div>
+        </li>
+      </ol>
+
+      <div style="margin-top:12px">
+        <button class="btn" onclick="gradeMC()">自动评分（选择题）</button>
+        <button class="btn" style="background:#6b7280" onclick="toggleAnswers()">显示/隐藏 答案</button>
+        <div id="mc-result" style="margin-top:10px"></div>
+      </div>
+
+      <div id="mc-answers" class="answer-key card">
+        <strong>答案（选择题）</strong>
+        <ol>
+          <li>B（林采居）</li>
+          <li>B（1901年）</li>
+          <li>B（1935年）</li>
+          <li>B（1951年）</li>
+          <li>B（1964年10月23日）</li>
+          <li>B（“平等的权利重于生命，不平等毋宁死。”）</li>
+          <li>B（教总）</li>
+          <li>B（1985年12月18日）</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="card" id="sa-section">
+      <h2>二、简答题（每题4分，共24分）</h2>
+      <ol>
+        <li class="short-answer">
+          <div>1) 简述林连玉为华文教育做出的三项重要贡献（用3~4句话）。</div>
+          <textarea id="sa1" placeholder="请在此写答案..."></textarea>
+        </li>
+        <li class="short-answer">
+          <div>2) 说明1964年林连玉被取消公民权前后，他做了哪些争取华教的工作？（用2~3句话）</div>
+          <textarea id="sa2" placeholder="请在此写答案..."></textarea>
+        </li>
+        <li class="short-answer">
+          <div>3) 写出并解释一句林连玉的名言，说明你为什么觉得这句话重要。（用2~3句话）</div>
+          <textarea id="sa3" placeholder="请在此写答案..."></textarea>
+        </li>
+        <li class="short-answer">
+          <div>4) 林连玉为什么被誉为“族魂”？请用3句以内说明理由。</div>
+          <textarea id="sa4" placeholder="请在此写答案..."></textarea>
+        </li>
+        <li class="short-answer">
+          <div>5) 列举两本或两类由林连玉出版或整理的著作名称或类型。</div>
+          <textarea id="sa5" placeholder="请在此写答案..."></textarea>
+        </li>
+        <li class="short-answer">
+          <div>6) 假设你要在1分钟内向朋友介绍林连玉，请写一段不超过三句话的介绍（要点：身份、主要贡献、被纪念的方式）。</div>
+          <textarea id="sa6" placeholder="请在此写答案..."></textarea>
+        </li>
+      </ol>
+
+      <div style="margin-top:12px">
+        <button class="btn" onclick="showSAHints()">显示参考要点（简答题）</button>
+        <div id="sa-hints" class="answer-key card">
+          <strong>参考要点（简答题）</strong>
+          <ol>
+            <li>建立教师组织（教师福利基金、教师会）、成立教总、与政府谈判争取华文地位、推动三大机构与马六甲会谈等。</li>
+            <li>继续领袖性争取：组织代表团、参与教育改革会议、反对改制与侵犯华文中学津贴的政策；为此被指控并走上法律斗争。</li>
+            <li>名言例："我们的文化，就是我们民族的灵魂。" 可说明文化与教育的重要性。</li>
+            <li>因为他长年为华教牺牲、组织动员并带领华社争取平等教育权利，死后被举办公祭并设纪念馆。</li>
+            <li>著作：如《风雨十八年》《华文教育呼吁录》《连玉诗存》《言论集》等。</li>
+            <li>一分钟介绍示例可涵盖：林连玉是马来亚杰出的华教领袖，为华文教育建立组织、争取权益，逝后成立纪念馆并定有华教节纪念。</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p class="muted">提示：如需把此文件导出为 PDF 以供打印，可在浏览器选择“打印”并保存为 PDF（页面设置：纵向，边距适中）。如要出题难度调整、增加答案详解或转换为选择题答题卡格式，我可以直接修改。</p>
+    </footer>
+  </div>
+
+  <script>
+    const answerKey = {q1:'A',q2:'B',q3:'B',q4:'B',q5:'B',q6:'B',q7:'B',q8:'B'};
+    function gradeMC(){
+      let score=0; let total=8; let unanswered=0;
+      for(let i=1;i<=8;i++){
+        const name = 'q'+i;
+        const opts = document.getElementsByName(name);
+        let chosen = null;
+        for(const o of opts) if(o.checked){ chosen=o.value; break; }
+        if(!chosen){ unanswered++; continue; }
+        if(chosen===answerKey[name]) score++;
+      }
+      const pts = score*2;
+      const res = document.getElementById('mc-result');
+      res.innerHTML = `<div class="result ${pts===16? 'correct':''}">选择题得分： <strong>${pts}</strong> / 16 （答对 ${score} 题，未答 ${unanswered} 题）</div>`;
+      window.scrollTo({top:document.getElementById('mc-section').offsetTop,behavior:'smooth'});
+    }
+    function toggleAnswers(){
+      const el = document.getElementById('mc-answers');
+      el.classList.toggle('show');
+    }
+    function showSAHints(){
+      document.getElementById('sa-hints').classList.toggle('show');
+      window.scrollTo({top:document.getElementById('sa-section').offsetTop,behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
